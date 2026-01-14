@@ -2,6 +2,7 @@ import "./globals.css";
 import Pixel from "@/components/Pixel";
 
 export const metadata = {
+  icons: { icon: '/favicon.png' },
   title: "PYRO WEAR — Doudoune Essential",
   description: "Livraison 24–48h au Maroc • Paiement à la livraison (COD).",
 };

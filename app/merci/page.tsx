@@ -1,30 +1,26 @@
-export default function Merci() {
-  return (
-    <main className="container" style={{ paddingBottom: 60 }}>
-      <section className="card" style={{ padding: 18 }}>
-        <h1 className="h1">Merci ✅</h1>
-        <p className="muted" style={{ marginTop: 12 }}>
-          Votre demande a été envoyée sur WhatsApp. Nous confirmons la commande avant expédition.
-        </p>
-        <div className="grid" style={{ marginTop: 14 }}>
-          <div className="card" style={{ padding: 14 }}>
-            <strong>Étape 1</strong>
-            <div className="muted">Répondre sur WhatsApp pour confirmer la taille + adresse.</div>
-          </div>
-          <div className="card" style={{ padding: 14 }}>
-            <strong>Étape 2</strong>
-            <div className="muted">Livraison gratuite 24–48h partout au Maroc.</div>
-          </div>
-          <div className="card" style={{ padding: 14 }}>
-            <strong>Étape 3</strong>
-            <div className="muted">Paiement à la livraison (COD).</div>
-          </div>
-        </div>
+'use client';
+import Link from "next/link";
+import Image from "next/image";
 
-        <div style={{ marginTop: 16 }}>
-          <a className="btn" href="/">Retour à la page</a>
+export default function Merci(){
+  return (
+    <div style={{minHeight:'100vh', display:'grid', placeItems:'center'}}>
+      <div className="container">
+        <div className="card" style={{padding:24, textAlign:'center'}}>
+          <Image src="/pyro-logo-header.png" alt="PYRO WEAR" width={160} height={60} style={{height:44, width:'auto', margin:'0 auto'}} />
+          <h1 className="h1" style={{marginTop:14}}>Merci !</h1>
+          <p className="muted" style={{marginTop:8}}>
+            On a bien reçu ta commande. On te contacte rapidement sur WhatsApp pour confirmer.
+          </p>
+          <div style={{display:'flex', gap:10, justifyContent:'center', flexWrap:'wrap', marginTop:16}}>
+            <Link className="btn" href="/" style={{textDecoration:'none'}}>Retour à la page</Link>
+            <Link className="btn-outline" href="/admin" style={{textDecoration:'none', borderRadius:999, padding:'12px 18px', fontWeight:900}}>Dashboard</Link>
+          </div>
+          <p className="muted" style={{fontSize:12, marginTop:14}}>
+            PYRO WEAR • Livraison partout au Maroc • COD
+          </p>
         </div>
-      </section>
-    </main>
-  );
+      </div>
+    </div>
+  )
 }
