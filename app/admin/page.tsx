@@ -52,6 +52,7 @@ export default function Admin(){
           <div className="card" style={{padding:24, maxWidth:520, margin:'0 auto'}}>
             <Image src="/pyro-logo-header.png" alt="PYRO WEAR" width={160} height={60} style={{height:44, width:'auto'}} />
             <h1 className="h2" style={{marginTop:14}}>Dashboard commandes</h1>
+<p style={{marginTop:8}}><a href="/admin/media" style={{padding:"10px 12px",borderRadius:10,background:"#2E3A54",color:"#fff",textDecoration:"none",fontWeight:800}}>Media Manager</a></p>
             <p className="muted" style={{marginTop:6}}>Entre le PIN admin pour voir les commandes.</p>
             <input className="input" placeholder="PIN" value={ask} onChange={(e)=>setAsk(e.target.value)} style={{marginTop:12}} />
             <button className="btn" style={{marginTop:12}} onClick={()=> setOk(ask === pin)}>Accéder</button>
