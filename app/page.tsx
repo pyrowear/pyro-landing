@@ -18,29 +18,29 @@ export default function Landing() {
     fr: {
       photos: "Photos",
       order: "Commander",
-      newdrop: "{t.newdrop}",
+      newdrop: {t.newdrop},
       title: PRODUCT,
-      subtitle: "{t.subtitle}",
+      subtitle: {t.subtitle},
       ship: "Livraison gratuite 24–48h partout au Maroc",
       cod: "Paiement à la livraison (COD)",
       returns: "Retours 7 jours",
-      confirm: "{t.confirm}",
-      orderNow: "{t.orderNow}",
-      fillForm: "{t.fillForm}",
-      trustLine: "{t.trustLine}",
-      benefitsTitle: "{t.benefitsTitle}",
-      formTitle: "{t.formTitle}",
-      formSub: "{t.formSub}",
-      name: "{t.name}",
-      phone: "{t.phone}",
-      city: "{t.city}",
-      address: "{t.address}",
-      send: "{t.send}",
-      ask: "{t.ask}",
-      faq: "{t.faq}",
+      confirm: {t.confirm},
+      orderNow: {t.orderNow},
+      fillForm: {t.fillForm},
+      trustLine: {t.trustLine},
+      benefitsTitle: {t.benefitsTitle},
+      formTitle: {t.formTitle},
+      formSub: {t.formSub},
+      name: {t.name},
+      phone: {t.phone},
+      city: {t.city},
+      address: {t.address},
+      send: {t.send},
+      ask: {t.ask},
+      faq: {t.faq},
       secured: "Paiement sécurisé (COD)",
       carriers: "Transporteurs",
-      reviews: "{t.reviews}",
+      reviews: {t.reviews},
       stock: "Stock limité",
       allMorocco: "Partout au Maroc",
     },
@@ -136,7 +136,7 @@ window.location.href = "/merci";
           <div style={{ display: "grid", gridTemplateColumns: "1.15fr .85fr", gap: 18, alignItems: "center" }}>
             <div className="grid" style={{ gap: 14 }}>
               
-<div style={{background:'#C98C1D',color:'#111',padding:'8px 12px',borderRadius:12,fontWeight:900,display:'inline-block',marginBottom:10}}>
+<div style={{background:'rgba(11,12,14,.06)',color:'var(--text)',padding:'8px 12px',borderRadius:12,fontWeight:900,display:'inline-block',marginBottom:10}}>
 🔥 {t.stock} : {stock}
 </div>
 
@@ -153,7 +153,7 @@ window.location.href = "/merci";
               </div>
 
               <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
-                <div style={{ color: "var(--gold)", fontWeight: 900, fontSize: 26 }}>{PRICE} MAD</div>
+                <div style={{ color: "var(--text)", fontWeight: 900, fontSize: 26 }}>{PRICE} MAD</div>
                 <div className="muted" style={{ fontSize: 13 }}>{t.confirm}</div>
               </div>
 
@@ -241,14 +241,14 @@ window.location.href = "/merci";
                 {t.formSub}
               </div>
             </div>
-            <div style={{ color: "var(--gold)", fontWeight: 900, fontSize: 22 }}>{PRICE} MAD</div>
+            <div style={{ color: "var(--text)", fontWeight: 900, fontSize: 22 }}>{PRICE} MAD</div>
           </div>
 
           <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", marginTop: 14 }}>
-            <input className="input" placeholder="{t.name}" value={name} onChange={(e) => setName(e.target.value)} />
-            <input className="input" placeholder="{t.phone}" value={phone} onChange={(e) => setPhone(e.target.value)} />
-            <input className="input" placeholder="{t.city}" value={city} onChange={(e) => setCity(e.target.value)} />
-            <input className="input" placeholder="{t.address}" value={address} onChange={(e) => setAddress(e.target.value)} />
+            <input className="input" placeholder={t.name} value={name} onChange={(e) => setName(e.target.value)} />
+            <input className="input" placeholder={t.phone} value={phone} onChange={(e) => setPhone(e.target.value)} />
+            <input className="input" placeholder={t.city} value={city} onChange={(e) => setCity(e.target.value)} />
+            <input className="input" placeholder={t.address} value={address} onChange={(e) => setAddress(e.target.value)} />
             <select className="input" value={size} onChange={(e) => setSize(e.target.value)}>
               <option value="S">Taille S</option>
               <option value="M">Taille M</option>
